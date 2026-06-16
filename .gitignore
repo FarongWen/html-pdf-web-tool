@@ -1,0 +1,13 @@
+# 转换输出目录
+runs/
+
+# Chrome 临时文件
+chrome-*-profile/
+chrome-*-profile-*/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
